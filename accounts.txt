@@ -1,0 +1,8 @@
+1001|Admin|Admin@123|0.0|9999999999|01-01-2000|admin|||
+2001|sandhya|Sandhya@123|48202.0|9874563214|26-08-2004|user|||
+2002|kanha|Kanha@123|6300.0|9862174538|7-09-2004|user|||
+2003|Harsh|Harsh@123|8400.0|9875565489|21-06-2004|user|||
+2004|Tulja Yadav|Tuly@1418|12498.0|9340860436|18-04-2003|user|||
+2005|Akshay|Akshay@123|3000.0|9585674552|13-07-2003|user|||
+2006|Muskan Patidar|Muskan@123|0.0|8989898989|16-05-2004|user|||
+2007|Sandhya|Sandhya@123|0.0|7889545565|26-08-2004|user|sandhya@gmail.com|khargone mp|Sandhy_123

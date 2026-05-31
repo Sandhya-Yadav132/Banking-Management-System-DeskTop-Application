@@ -1,0 +1,38 @@
+{
+  "2001": [
+    {
+      "transaction_id": 1,
+      "date": "31-05-2026",
+      "time": "19:09:50",
+      "type": "Transfer",
+      "amount": 5000.0,
+      "balance": 48502.0
+    },
+    {
+      "transaction_id": 3,
+      "date": "31-05-2026",
+      "time": "19:15:35",
+      "type": "Deposit",
+      "amount": 100.0,
+      "balance": 48502.0
+    },
+    {
+      "transaction_id": 1,
+      "date": "31-05-2026",
+      "time": "19:23:45",
+      "type": "Withdraw",
+      "amount": 300.0,
+      "balance": 48202.0
+    }
+  ],
+  "2002": [
+    {
+      "transaction_id": 2,
+      "date": "31-05-2026",
+      "time": "19:09:50",
+      "type": "Balance Update",
+      "amount": 5000.0,
+      "balance": 6300.0
+    }
+  ]
+}
